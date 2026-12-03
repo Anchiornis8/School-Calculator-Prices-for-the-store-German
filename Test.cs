@@ -16,7 +16,7 @@ double RabattNumber = double.Parse(Rabatt);
 
 double preis = amountNumber * priceNumber;
 
-if (amountNumber > 0)
+if ( (amountNumber > 0) && (amountNumber = 4) )
 {
 
     Console.WriteLine ("Der Preis ist " + preis);
@@ -27,7 +27,7 @@ else
     Console.WriteLine("Error");
 }
 
-if (RabattNumber > 0)
+if ( (RabattNumber > 0) && (amountNumber > 0) )
 {
 
     double totalRabatt = priceNumber / 100 * RabattNumber;
