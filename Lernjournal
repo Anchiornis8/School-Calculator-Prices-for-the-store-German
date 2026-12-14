@@ -1,0 +1,248 @@
+Git & Github LERNJOURNAL
+ 
+Ich schätze, git ist dafür zuständig, die Vorgänge zu speichern. Mit git log -–oneline zeigt es die Commits an. Die Commits sind glaubs die verschiedenen Änderungen zu den Zeiten.
+
+ 
+Git verwaltet die Commits, GitHub ist das, wo man den Code teilen kann und so. Repos machen ist noch ok und ich bin fertig mit Einführung in GitHub. In 03 mach ich, was dort steht.
+
+ 
+Git log –oneline ist alle Commits und so anzeigen. Commits sind die Vorgänge, die man speichern kann, damit man jederzeit zurückgehen kann.
+
+  
+Weiss nicht, ob das die Idee gewesen wäre
+ 
+
+git help zeigt befehle an
+
+ 
+Aber sowas kommt immer. Jeder Befehl für git startet mit git.
+
+ Das existiert auch. Ich glaube, ich hab mein Projekt geschrottet.
+
+ 
+Das existiert auch noch.
+ 
+Issue sind Fehler (bugs) die man sich notiert. Branch sind die Zweige in einem Projekt, Commit die Zweige in der Branch anders kann ichs nicht erklären. Pull Request weiss ich nicht mehr.
+  
+Das sind Issues, hier ists nur ein Beispiel
+
+
+ 
+Sie kann verständlich sein, Link weissihc nicht und es funktioniert wahrscheinlich. Ich könnte es natürlch noch weiter bearbeiten.
+
+ Das kommt raus
+
+Ich glaube, Pullrequests sind, wenn man die Seiten zusammenfügt. Merge nennt sichs glaubs auch noch. Das ist das Einzige, was ich da nicht merken konnte, ich wird mich jetzt langweilen…
+
+Yay, ich hab Git verstanden und kann jetzt nichts mehr tun, wenigstens krieg ich keine Hausaufgaben
+ Wow, ich hab noch nie so einfach Aufträge gesehen. Wieso quält ihr mich mit dem? Wiesoooooo. Eigentlich müsste es löse das Blatt heissen.
+
+ 
+Beim manuellen Berechnen entstehen Fehler. Da könnten die Operationen falsch sein. Oder sonst was vertauscht, aber das ist Problem. 
+Der Gesamtpreis eines Einkaufs soll zuverlässig bestimmt werden ist ein Ziel weil es ist bloss ein Ziel.
+Wir programmieren eine C Anwendung könnte eine Lösung oder ein ziel sein, das ist nicht so eindeutig.
+Einzelpreis und Menge müssen ist nicht eindeutig.
+Der Einkauf soll ist ein Ziel
+Das Programm verwendet ist eine lösung, am ehesten aber auch nicht so eindeutig
+Der berechnete Gesamtpreis wird ist ein Zustand, ein Fakt eine Aussage, halt so und das soll ich lösen? Hier habt ihrs. Ups, wart mal, musste ichs überhaupt so tun? Egal.
+ Bitte sehen sie oben nach, falls sie diesen Auftrag vergeblich suchen. Aber seltsam, ich kanns leider nicht beenden.
+ 
+Das Programm soll einfach sein ist eine Wunschvorstellung, das zweite auch. Einfach, meint er damit die UI oder den code? Es könnte beides sein und bei Berechnung ists ganz vage. Traurigerweise war der formulierer zu dumm dafür, das vernünftig zu formulieren, das kann ich daraus ableiten. Besser wären Das Programm sollte einfach zu bedienen sein, Das Programm sollte übersichtlich programmiert sein, Die Berechnung muss mathematisch korrekt sein, etc. Ende.
+ Alter, wie weit wollt ihr mich noch quälen? Also, Eingabe ist das, was man reinschreibt. Zum Beispiel wenn man nach dem Namen abgefragt wird und den Namen eingibt. Verarbeitung ist, wenn es mit dem Namen in einem Satz oder so, wenn der Name in einen Satz gesteckt wird, Ausgabe ist, wenn der Computer den Satz ausgibt. Oder einfacher gesagt, Huhn. Das Huhn frisst ist Eingabe, dann wenn das Korn verarbeitet wird und wenn es dann wieder rauskommt. Das hat mich fünf Minuten gekostet.
+ Von da. Und ok, ja, noch ein Beispiel? Highscore. Ein Gegner wird durch Tastendruck gekillt, es rechnet Punkte rauf und fertig ist der Platz.
+ 
+Das Programm funktioniert nicht, da zwei Zahlen vertauscht wurden zb. 3-7=z
+3 = a
+7= b
+Das Programm sollte jede Berechnung korrekt ausführen, ohne das die Zahl im minus landet.
+Die Zahl z darf nicht im Minus landen
+A muss grösser sein als b
+Bei fehlerhaften Bedingungen soll das Programm eine Fehlermeldung ausgeben
+Ähm, Logik, bitte sagen sie mir, dass sie das jetzt verstehen, einfacher kann ichs nicht erklären.
+ 
+Test A, Apfelschorle, Preis ist 2.50 das dann mal 3 gibt CHF 7.50
+Test B ist 5.80 mal zwei da ists CHF 11.6
+Immer Preis mal Menge. Und ist das verständlich? Nein, dann kann ichs nicht anders erklären.
+ 
+Rechenweg. A mal B minus 3 geteilt durch 2
+A = 3
+B = 8
+3 * 8 – 3 : 2 = 22.5
+A = 5
+B = 2
+5 * 2 – 3 : 2 = 3.5
+Eingabe ist man gibt A und B ein?
+Verarbeitung ist die Rechnung
+Ist das verständlich genug?
+Fertig?
+Gut, ich bin durch damit. Ich gehe jetzt allein programmieren.
+ 
+Also das :2 wills nicht machen. Es macht nur das * also ic glaub, ich muss es anders machen
+ 
+Yay, es geht. Ich lass das jetzt so
+ 
+LERNSESSION 6
+Es kann keine Rabatte machen.
+ 
+Was ist ein Rabatt? Rechnung wäre Rabatt ausrechnen und dann Preis – Rabatt. Rabatt geht indem man Preis : 100 * Rabatt
+Wenn Menge = 0 ist, dann kommt «Error»
+ Das ist erst einmal mit dem Menge = 0 Error
+Code:
+
+Console.WriteLine ("Was für einen Artikel kaufst du?");
+Console.ReadLine ();
+
+Console.WriteLine ("Wie gross ist der Preis?");
+string price = Console.ReadLine();
+double priceNumber = double.Parse(price);
+
+Console.WriteLine ("Wie viele Artikel kaufst du?");
+string amount = Console.ReadLine();
+int amountNumber = int.Parse(amount);
+
+Console.WriteLine ("Wie gross ist der Rabatt? (kann auch 0 sein) ");
+string Rabatt = Console.ReadLine();
+double RabattNumber = double.Parse(Rabatt);
+
+double preis = amountNumber * priceNumber;
+
+if (amountNumber > 0)
+{
+
+    Console.WriteLine ("Der Preis ist " + preis);
+
+}
+else
+{
+    Console.WriteLine("Error");
+}
+
+if (RabattNumber > 0)
+{
+
+    double totalRabatt = priceNumber / 100 * RabattNumber;
+    double newPrice = preis - totalRabatt;
+    Console.WriteLine("Der neue Preis ist " + newPrice);
+
+}
+else
+{
+    Console.WriteLine("Dieser Artikel hat keinen Rabatt");
+}
+Ich hasse PAP, die helfen mir rein gar nicht.
+
+
+Console.WriteLine ("Was für einen Artikel kaufst du?");
+Console.ReadLine ();
+
+Console.WriteLine ("Wie gross ist der Preis?");
+string price = Console.ReadLine();
+double priceNumber = double.Parse(price);
+
+Console.WriteLine ("Wie viele Artikel kaufst du?");
+string amount = Console.ReadLine();
+int amountNumber = int.Parse(amount);
+
+Console.WriteLine ("Wie gross ist der Rabatt? (kann auch 0 sein) ");
+string Rabatt = Console.ReadLine();
+double RabattNumber = double.Parse(Rabatt);
+
+double preis = amountNumber * priceNumber;
+
+if (amountNumber > 0)
+{
+
+    Console.WriteLine ("Der Preis ist " + preis);
+
+}
+else
+{
+    Console.WriteLine("Error");
+}
+
+if ( (RabattNumber > 0) && (amountNumber > 0) )
+{
+
+    double totalRabatt = priceNumber / 100 * RabattNumber;
+    double newPrice = preis - totalRabatt;
+    Console.WriteLine("Der neue Preis ist " + newPrice);
+
+}
+else
+{
+    Console.WriteLine("Dieser Artikel hat keinen Rabatt");
+}
+ Der geflikte Code, damit der Rabatt nicht ausgerechnet wird, falls die Menge 0 ist
+
+
+
+
+Testing Tabelle:
+Preis	Menge	Rabatt	Endpreis	Endpreis mit Rabatt
+2.50	0	20 %	-	-
+3.00	9	20 %	27	26.4
+6.00	3	20 %	18	16.8
+3.20	2	20 %	6.4	5.760000000000001
+				
+
+ 
+Es ist unpraktisch, weil der code dann unübersichtlich und lang wird.
+ 
+Platz 2, ja, Platz 2
+Platz 3, ja, platz 3
+Platz 4, nein, platz 5
+ 
+Sonst würde die 3 nicht zur Bedienung zählen.
+ 
+ 
+So geht’s auch
+ 
+ 
+Wenn der Akku null ist, endet die Schleife. Es gibt den Akku immer aus und macht es kleiner also 3, 2, 1, 0 einfach ohne null. Wenn der Startwert 0 ist, passiert gar nichts.
+ 
+ 
+Hier ists
+ 
+Es fehlt tickets ++ oder tickets -- da es sonst immer gleichbleibt. Es kommt immer darauf an, was man sehen will, aber es ist eher tickets -- für den Verkaufsautomat, da die Tickets beim Verkauf immer weniger werden. Wenn es aber für den Besucher ist, dann ++ weil man mehr Tickets hat.
+
+ 
+ 
+Es wiederholt, bis man 2 oder 1 eingibt
+ 
+A) Spindnummer ausgeben ist while weils nicht am anfang ausgeben muss. 
+B) Vorrat herunterzählen ist do while, weils machen soll bis es durch ist
+C) auch do While weils mindestens einmal mache soll
+ 
+Man muss bloss 
+} while (auswahl != 1 && auswahl != 2); 
+zu 
+} while (auswahl != 1 && auswahl != 2  && auswahl != 3); 
+ändern.
+
+ 
+Ab irgendeiner Menge wird das ganze einfach unhandlich.
+
+ 
+
+ 
+Normalerweise muss man bisher den Rabatt eingeben. Ungültige Mengen sind bei der schleife if (amountNumber > 0).
+
+PAP mach ich immer noch nicht, ich mein es ernst, den rest kriegen sie schon aber nicht das PAP
+
+ 
+Das ist falls man noch mehr Mengen macht die ungültig. Es ist einfach ungültig, wenn man noch 4 eingibt.
+
+Ich verstehe jetz nicht mehr, was wir noch tun müssten.
+ 
+Ich weiss nicht, was wir bei LS9 machen werden. Aber Zwischenstand ist das die Menge 4 noch ungültig ist.
+
+LS 9
+ 
+Die rausgekommene sache ist genauso gross, wie ich erwartet hab. Menge und Rabbat und so.
+
+ 
+Bei menge = 4 kommen nur 3 Etiketten raus, weil i < menge die 4 nicht mitzählt. Mit i <= menge kommen alle 4 Etiketten raus.
+ Ich habe immer noch kein z
+ 
+Die do while fragt so lange nach der Menge, bis sie grösser als 0 ist. Die for-Schleife macht für jeden Artikel ein Etikett. Der Rabatt wird vom ganzen Preis abgezogen. Wenn der Rabatt 0 ist, bleibt der Preis gleich.
+
