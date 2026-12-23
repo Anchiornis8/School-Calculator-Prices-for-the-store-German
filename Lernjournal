@@ -249,3 +249,13 @@ Bei menge = 4 kommen nur 3 Etiketten raus, weil i < menge die 4 nicht mitzählt.
  
 Die do while fragt so lange nach der Menge, bis sie grösser als 0 ist. Die for-Schleife macht für jeden Artikel ein Etikett. Der Rabatt wird vom ganzen Preis abgezogen. Wenn der Rabatt 0 ist, bleibt der Preis gleich.
 
+
+LS 10
+
+Das programm zeigt zuerst das Menü an, danach berechnet das Programm die Gebürh wenn man eins eingibt und die Ausleihtage eingibt. Die ersten 6 tage sind gratis und ab 7 kostet jeder weitere Tag extra. 
+am schluss springts zurück zum Menü
+
+Die Gebührgrenze ist falsch. Und wenn man bei der Menüauswahl eine Zahl statt einen Buchstaben ausgibt,stürzt das Programm ab, da es falsch konvertiert. 
+Ich werd nur den Code machen, nicht das PAP.
+
+Bei der Lernsession haben wir zuerst den Code untersucht und dann mit dem Debugger verbessert. Dabei haben wir gelernt, das wir mit dem Debugger Fehler finden können.
